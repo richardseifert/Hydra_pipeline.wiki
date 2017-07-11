@@ -2,6 +2,8 @@
 * numpy
 * astropy
 * scipy
+Add versions
+***
 
 # Recipe Logs
 When running, the pipeline looks at a recipe log to determine how to reduce the data. The recipe log tells the pipeline which images to use for each stage of the reduction, as well as which fibers should be used. Recipe logs can be generated with the following command:
@@ -15,3 +17,10 @@ These recipe logs are generated based on the headers of images found in indata/d
 
 # Directory Structure
 As the pipeline runs, it creates a directory in both `calib/` and `outdata/` in which to store results of the reduction.
+***
+
+***
+
+***
+
+***
