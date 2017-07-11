@@ -17,15 +17,15 @@
 
    OR
 
-Type the following commands in order,
+   Type the following commands in order,
 
-`python hydra_pipeline.py flat direc`.
+   `python hydra_pipeline.py flat direc`.
 
-`python hydra_pipeline.py thar direc`.
+   `python hydra_pipeline.py thar direc`.
 
-`python hydra_pipeline.py sky direc`.
+   `python hydra_pipeline.py sky direc`.
 
-`python hydra_pipeline.py target direc`.
+   `python hydra_pipeline.py target direc`.
 
 # Recipe Logs
 When running, the pipeline looks at a recipe log to determine how to reduce the data. The recipe log tells the pipeline which images to use for each stage of the reduction, as well as which fibers should be used. Recipe logs can be generated with the following command:
