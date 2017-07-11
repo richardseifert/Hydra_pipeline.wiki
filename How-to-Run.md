@@ -7,3 +7,5 @@
 When running, the pipeline looks at a recipe log to determine how to reduce the data. Recipe logs can be generated with the following command:
 
 `python ./hydra_pipeline.py recipe-log direc`
+
+These recipe logs are generated based on the headers of images found in indata/direc, so it's **strongly advised** that you **check the recipe log** that was generated to ensure that it is correct.
