@@ -1,0 +1,5 @@
+Requirements:
+* numpy
+* astropy
+* scipy
+
