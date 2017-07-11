@@ -7,9 +7,21 @@
 1. Up FITS images in a directory inside `indata/`(e.g. `indata/direc/`)
 2. Run the command `python hydra_pipeline.py recipe-log direc`, where `direc` is the directory in `indata/` where the data is stored.
 3. View the recipe log generated, which should be located at `recipes/direc.recipe`. Make any changes you see fit.
-4a. Type the command,
+4a. Type the command, 
 
 `python hydra_pipeline.py full-reduce direc`.
+
+OR
+
+4b. Type the following commands in order,
+
+`python hydra_pipeline.py flat direc`.
+
+`python hydra_pipeline.py thar direc`.
+
+`python hydra_pipeline.py sky direc`.
+
+`python hydra_pipeline.py target direc`.
 
 # Recipe Logs
 When running, the pipeline looks at a recipe log to determine how to reduce the data. The recipe log tells the pipeline which images to use for each stage of the reduction, as well as which fibers should be used. Recipe logs can be generated with the following command:
