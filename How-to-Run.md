@@ -11,13 +11,13 @@
 
 3) View the recipe log generated, which should be located at `recipes/direc.recipe`. Make any changes you see fit.
 
-4a) Type the command, 
+4) Type the command, 
 
 `python hydra_pipeline.py full-reduce direc`.
 
 OR
 
-4b) Type the following commands in order,
+Type the following commands in order,
 
 `python hydra_pipeline.py flat direc`.
 
