@@ -2,8 +2,6 @@
 * numpy
 * astropy
 * scipy
-Add versions
-***
 
 # Recipe Logs
 When running, the pipeline looks at a recipe log to determine how to reduce the data. The recipe log tells the pipeline which images to use for each stage of the reduction, as well as which fibers should be used. Recipe logs can be generated with the following command:
