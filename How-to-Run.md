@@ -5,11 +5,11 @@
 
 # Quick Rundown
 
-1)Up FITS images in a directory inside `indata/`(e.g. `indata/direc/`)
+1) Up FITS images in a directory inside `indata/`(e.g. `indata/direc/`)
 
-2)Run the command `python hydra_pipeline.py recipe-log direc`, where `direc` is the directory in `indata/` where the data is stored.
+2) Run the command `python hydra_pipeline.py recipe-log direc`, where `direc` is the directory in `indata/` where the data is stored.
 
-3)View the recipe log generated, which should be located at `recipes/direc.recipe`. Make any changes you see fit.
+3) View the recipe log generated, which should be located at `recipes/direc.recipe`. Make any changes you see fit.
 
 4a) Type the command, 
 
