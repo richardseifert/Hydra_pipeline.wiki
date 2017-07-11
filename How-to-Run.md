@@ -13,9 +13,9 @@
 
 4) Type the command, 
 
-`python hydra_pipeline.py full-reduce direc`.
+   `python hydra_pipeline.py full-reduce direc`.
 
-OR
+   OR
 
 Type the following commands in order,
 
