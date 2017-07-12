@@ -21,4 +21,4 @@ Shown below is an example recipe log,
     2,sky,Feb13_16025.fits Feb13_16026.fits Feb13_16027.fits,16 17 32 33 38 42 43 77 82 94 96
     2,object,Feb13_16025.fits Feb13_16026.fits Feb13_16027.fits,2 5 6 10 15 18 21 24 26 27 28 37 39 40 41 44 51 57 58 61 62 63 64 66 67 71 73 76 78 81 83 84 85 87 88 90 91 98
 
-This hypothetical data consists of two pointings, 1 and 2. For each of these pointings, there are four types of images, flat, comp, sky, and object. There is also a fifth image type, zero, which is not specific to any pointing. 
+This hypothetical data consists of two pointings, 1 and 2. For each of these pointings, four types of images have been taken: flat, comp, sky, and object. Bias images have also been taken, denoted by IMAGE_TYPE = zero, but these images are not specific to any one pointing, so they have no value for POINTING.
