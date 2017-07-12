@@ -1,7 +1,7 @@
 # Requirements
-* numpy
-* astropy
-* scipy
+* numpy (1.11.3)
+* astropy (1.2.1)
+* scipy (0.18.1)
 
 # Quick Rundown
 
