@@ -11,7 +11,7 @@ These recipe logs are generated based on the headers of images found in indata/d
 Shown below is an example recipe log,
 
     #POINTING,IMAGE_TYPE,FILE_NAMES,FIBER_NUMBERS
-    -1,zero,Feb13_16043.fits Feb13_16071.fits,
+    ,zero,Feb13_16043.fits Feb13_16071.fits,
     1,flat,Feb13_16018.fits,2 4 5 6 7 8 13 15 16 17 18 20 21 23 25 26 27 28 29 31 33 35 37 39 40 41 42 43 44 47 50 51 52 54 57 58 61 62 63 64 65 67 69 70 71 73 74 76 78 79 82 83 84 85 86 87 88 91 96 97 98 99
     1,comp,Feb13_16019.fits Feb13_16023.fits,2 4 5 6 7 8 13 15 16 17 18 20 21 23 25 26 27 28 29 31 33 35 37 39 40 41 42 43 44 47 50 51 52 54 57 58 61 62 63 64 65 67 69 70 71 73 74 76 78 79 82 83 84 85 86 87 88 91 96 97 98 99
     1,sky,Feb13_16020.fits Feb13_16021.fits Feb13_16022.fits,2 7 17 28 33 39 41 52 67 83 97
