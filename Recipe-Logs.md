@@ -1,10 +1,12 @@
-When running, the pipeline looks at a recipe log to determine how data in `indata/` should be grouped and reduced. Recipe logs can be generated with the following command:
+When running, the pipeline looks at a recipe log to determine how data should be grouped and reduced. Recipe logs can be generated with the following command:
 
 `python ./hydra_pipeline.py recipe-log direc`,
 
 where `direc` is a directory loacted in `indata/` that contains the data you want to reduce.
 
 These recipe logs are generated based on the headers of images found in indata/direc, so it's **strongly advised** that you **check the recipe log** that was generated to ensure that it is correct and make changes where you see fit.
+
+
 
 Shown below is an example recipe log,
 
@@ -18,3 +20,5 @@ Shown below is an example recipe log,
     2,comp,Feb13_16024.fits Feb13_16028.fits,2 5 6 10 15 16 17 18 21 24 26 27 28 32 33 37 38 39 40 41 42 43 44 51 57 58 61 62 63 64 66 67 71 73 76 77 78 81 82 83 84 85 87 88 90 91 94 96 98
     2,sky,Feb13_16025.fits Feb13_16026.fits Feb13_16027.fits,16 17 32 33 38 42 43 77 82 94 96
     2,object,Feb13_16025.fits Feb13_16026.fits Feb13_16027.fits,2 5 6 10 15 18 21 24 26 27 28 37 39 40 41 44 51 57 58 61 62 63 64 66 67 71 73 76 78 81 83 84 85 87 88 90 91 98
+
+This hypothetical data consists of two pointings, 1 and 2. For each of these pointings, there are four types of images, flat, comp, sky, and object. There is also a fifth image type, zero, which is not specific to any pointing. 
