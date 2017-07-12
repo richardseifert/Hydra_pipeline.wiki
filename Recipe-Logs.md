@@ -1,6 +1,6 @@
 When running, the pipeline looks at a recipe log to determine how to reduce the data. The recipe log tells the pipeline which images to use for each stage of the reduction, as well as which fibers should be used. Recipe logs can be generated with the following command:
 
-`python ./hydra_pipeline.py recipe-log direc`,
+        `python ./hydra_pipeline.py recipe-log direc`,
 
 where `direc` is a directory loacted in `indata/` that contains the data you want to reduce.
 
