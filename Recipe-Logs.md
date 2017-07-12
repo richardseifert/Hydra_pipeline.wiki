@@ -22,3 +22,5 @@ Shown below is an example recipe log,
     2,object,Feb13_16025.fits Feb13_16026.fits Feb13_16027.fits,2 5 6 10 15 18 21 24 26 27 28 37 39 40 41 44 51 57 58 61 62 63 64 66 67 71 73 76 78 81 83 84 85 87 88 90 91 98
 
 This hypothetical data consists of two pointings, 1 and 2. For each of these pointings, four types of images have been taken: flat, comp, sky, and object. Bias images have also been taken, denoted by IMAGE_TYPE = zero, but these images are not specific to any one pointing, so they have no value for POINTING.
+
+Each line details one step of the reduction. It specifies the pointing, the image type, the filenames of images to use, and the numbers of fibers reduce.
