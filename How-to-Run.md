@@ -39,5 +39,3 @@ where `direc` is a directory loacted in `indata/` that contains the data you wan
 These recipe logs are generated based on the headers of images found in indata/direc, so it's **strongly advised** that you **check the recipe log** that was generated to ensure that it is correct and make changes where you see fit.
 
 
-# Directory Structure
-As the pipeline runs, it creates a directory in both `calib/` and `outdata/` in which to store results of the reduction.
