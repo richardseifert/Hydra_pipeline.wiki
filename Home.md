@@ -15,3 +15,11 @@ Reductions are broken down into 5 stages:
     * Extract a master sky spectrum
 5. `target`
     * Extract target spectra
+
+# Directory Structure
+Data and reduction products are organized into three directories:
+* `indata/`
+* `calib/`
+* `outdata/`
+
+When the pipeline is reducing a directory of data (e.g. `direc`), it looks for raw data in `indata/direc/`, saves and loads intermediate reduction products to and from `calib/direc/`, and saves final products to `outdata/direc/`.
