@@ -6,8 +6,8 @@ where `direc` is a directory loacted in `indata/` that contains the data you wan
 
 Reductions are broken down into 5 stages:
 1. flat
-* Locate fibers
-* Generate fiber throughput map
+    * Locate fibers
+    * Generate fiber throughput map
 2. thar
 * Determine wavelength solution
 3. skyflat
