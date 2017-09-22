@@ -27,4 +27,4 @@ Shown below is an example of a short recipe log with only two pointings.
 2,object,Feb15_17017.fits Feb15_17018.fits Feb15_17019.fits,2 3 5 16 18 26 27 28 29 31 35 41 43 44 50 62 67 71 72 76 77 80 86 98 100
 ```
 
-The first is a skyflat pointing and the second is a science pointing. The first two recipe in both pointings are the `flat` and `comp` recipes (order never matters). These are required by all pointings in order for the pointing to be reduced. This is because `flat` and `comp` produce intermediate reduction products that are used in the other three reduction procedures, `skyflat`, `target`, and `sky`.
+The first is a skyflat pointing and the second is a science pointing. The first two recipe in both pointings are the `flat` and `comp` recipes (order never matters). These are required by all pointings in order for the pointing to be reduced. This is because the procedures for `flat` and `comp` produce intermediate reduction products that are used in the other three reduction procedures, `skyflat`, `target`, and `sky`.
