@@ -5,23 +5,25 @@
 
 # Quick Rundown
 
-1) Move a directory with FITS images to be reduced into the `indata/` directory.
+1) Move a directory (e.g. `direc`) with FITS images to be reduced into the `indata/` directory. From now on, `direc` refers to this directory.
 
-2) Run the command `python hydra_pipeline.py recipe-log direc`, where `direc` is a directory in `indata/` where the data is stored.
+2) Run the command `python hydra_pipeline.py recipe-log direc`.
 
 3) View the recipe log generated, located at `recipes/direc.recipe`. Make any changes you see fit.
 
 4) Type the command, 
 
-   `python hydra_pipeline.py full-reduce direc`.
+   `python hydra_pipeline.py full-reduce direc`,
 
-   Which is equivalent to typing the following commands in order,
+   which is equivalent to typing the following commands in order:
 
-   `python hydra_pipeline.py flat direc`.
+   `python hydra_pipeline.py flat direc`,
 
-   `python hydra_pipeline.py thar direc`.
+   `python hydra_pipeline.py thar direc`,
 
-   `python hydra_pipeline.py sky direc`.
+   `python hydra_pipeline.py sky direc`,
+
+   `python hydra_pipeline.py skyflat direc`,
 
    `python hydra_pipeline.py target direc`.
 
