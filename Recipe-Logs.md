@@ -14,7 +14,7 @@ Recipe logs are composed of lines which represent individual instructions for ho
 
 ## Pointings
 
-<span style="color:red">\*\*\*Some basic intro to what I mean by "pointing"***</span>.
+\*\*\*Some basic intro to what I mean by "pointing"***
 
 Shown below is an example of a short recipe log with only two pointings. One is a skyflat pointing and the other is a science pointing. 
 
