@@ -15,9 +15,7 @@
 
    `python hydra_pipeline.py full-reduce direc`.
 
-   OR
-
-   Type the following commands in order,
+   Which is equivalent to typing the following commands in order,
 
    `python hydra_pipeline.py flat direc`.
 
