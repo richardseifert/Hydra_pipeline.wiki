@@ -4,6 +4,20 @@ When running, the pipeline looks at a recipe log to determine how data should be
 
 where `direc` is a directory loacted in `indata/` that contains the data you want to reduce.
 
+Reductions are broken down into 5 stages:
+1. flat
+* Locate fibers
+* Generate fiber throughput map
+2. thar
+* Determine wavelength solution
+3. skyflat
+* Extract skyflat spectra
+* Make corrections to wavelength solution
+4. sky
+* Extract a master sky spectrum
+5. target
+* Extract target spectra
+
 These recipe logs are generated based on the headers of images found in indata/direc, so it's **strongly advised** that you **check the recipe log** that was generated to ensure that it is correct and make changes where you see fit.
 
 
