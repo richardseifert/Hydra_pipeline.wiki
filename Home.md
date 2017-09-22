@@ -1,1 +1,17 @@
 Welcome to the Hydra_pipeline wiki!
+
+# Overview of Reductions
+
+Reductions are broken down into 5 stages:
+1. `flat`
+    * Locate fibers
+    * Generate fiber throughput map
+2. `thar`
+    * Determine wavelength solution
+3. `skyflat`
+    * Extract skyflat spectra
+    * Make corrections to wavelength solution
+4. `sky`
+    * Extract a master sky spectrum
+5. `target`
+    * Extract target spectra
