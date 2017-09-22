@@ -12,7 +12,10 @@ Recipe logs are composed of lines which represent individual instructions for ho
 * `FILE_NAMES` - Names of files to be reduced with this reduction procedure. These files must exist in `indata/direc/`.
 * `FIBER_NUMBERS` - The fibers to reduce (1 - 100).
 
-## Example Recipe Log
+## Pointings
+
+***Some basic intro to what I mean by "pointing"***
+
 Shown below is an example of a short recipe log with only two pointings. One is a skyflat pointing and the other is a science pointing. 
 
 ```
