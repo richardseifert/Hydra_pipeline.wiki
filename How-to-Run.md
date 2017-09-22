@@ -7,9 +7,9 @@
 
 1) Move a directory with FITS images to be reduced into the `indata/` directory.
 
-2) Run the command `python hydra_pipeline.py recipe-log direc`, where `direc` is the directory in `indata/` where the data is stored.
+2) Run the command `python hydra_pipeline.py recipe-log direc`, where `direc` is a directory in `indata/` where the data is stored.
 
-3) View the recipe log generated, which should be located at `recipes/direc.recipe`. Make any changes you see fit.
+3) View the recipe log generated, located at `recipes/direc.recipe`. Make any changes you see fit.
 
 4) Type the command, 
 
