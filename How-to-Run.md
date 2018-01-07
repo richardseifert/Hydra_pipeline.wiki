@@ -9,7 +9,7 @@
 
 2) Run the command `python hydra_pipeline.py recipe-log direc`. [More about recipe logs](https://github.com/richardseifert/Hydra_pipeline/wiki/Recipe-Logs).
 
-3) View the recipe log generated, located at `recipes/direc.recipe`. Make any changes you see fit.
+3) View the recipe log generated, located at `recipes/direc.recipe`. Make any changes you see fit based on which files and fibers you want to be reduced.
 
 4) Type the command, 
 
