@@ -3,7 +3,7 @@
 * astropy (1.2.1 or better)
 * scipy (0.18.1 or better)
 
-# Quick Rundown
+# Quick Start
 
 1) Move a directory (e.g. `direc`) with FITS images to be reduced into the `indata/` directory. From now on, `direc` refers to this directory.
 
