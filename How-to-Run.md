@@ -5,7 +5,7 @@
 
 # Quick Start
 
-1) Move a directory (e.g. `direc`) with FITS images to be reduced into the `indata/` directory. From now on, `direc` refers to this directory.
+1) Move a directory (e.g. `direc`) with raw Hydra data into the `indata/` directory. From now on, `direc` refers to this directory.
 
 2) Run the command `python hydra_pipeline.py recipe-log direc`. [More about recipe logs](https://github.com/richardseifert/Hydra_pipeline/wiki/Recipe-Logs).
 
