@@ -1,5 +1,5 @@
 Welcome to the Hydra Reduction Pipeline wiki!
-
+For a brief description of how to run the pipeline, visit the [Wiki](https://github.com/richardseifert/Hydra_pipeline/wiki/How-to-Run)
 # Overview of Reductions
 
 Reductions are broken down into 5 stages:
