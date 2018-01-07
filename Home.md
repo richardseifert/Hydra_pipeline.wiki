@@ -1,4 +1,4 @@
-Welcome to the Hydra_pipeline wiki!
+Welcome to the Hydra Reduction Pipeline wiki!
 
 # Overview of Reductions
 
