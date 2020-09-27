@@ -1,6 +1,6 @@
 Welcome to the Hydra Reduction Pipeline wiki!
 
-For a brief description of how to run the pipeline, see [How-to-Run](https://github.com/richardseifert/Hydra_pipeline/wiki/How-to-Run)
+For a brief description of how to run the pipeline, see [How to Run](https://github.com/richardseifert/Hydra_pipeline/wiki/How-to-Run)
 
 # Overview of Reductions
 
